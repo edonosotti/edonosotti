@@ -30,11 +30,11 @@ solutions and turning ideas into practical software.
 
 **Cloud · Infrastructure · DevOps**
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,github,gitlab" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform,github,gitlab,ansible,docker,kubernetes" />
 
 **Languages · Application Development**
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,react,svelte,js,ts" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,react,svelte,js,ts,java,firebase,tauri" />
 
 </div>
 
