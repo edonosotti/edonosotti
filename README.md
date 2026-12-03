@@ -9,7 +9,7 @@
 
 </div>
 
-## 😼 About me
+## About me
 
 I'm a **Cloud Solutions Architect** working in the IoT
 industry, with a passion for artificial intelligence,
@@ -24,7 +24,7 @@ solutions and turning ideas into practical software.
 - ⚙️ Infrastructure as code and automation
 - ✍️ Technical writing and knowledge sharing
 
-## 🛠️ Technologies & tools
+## Technologies & tools
 
 <div align="center">
 
@@ -37,26 +37,6 @@ solutions and turning ideas into practical software.
 <img src="https://skillicons.dev/icons?i=python,nodejs,react,svelte,js,ts" />
 
 </div>
-
-## 🚀 Featured projects
-
-| Project | Description |
-| :--- | :--- |
-| [**PIIRIP Document Anonymizer**](https://github.com/edonosotti/piirip-doc-anonymizer) | Command-line tool for redacting personally identifiable information from documents. |
-| [**Tauri + SvelteKit Playground**](https://github.com/edonosotti/tauri-sveltekit-playground-app) | A playground for cross-platform desktop application development. |
-| [**Gmail Accounting Automation**](https://github.com/edonosotti/gmail-accounting-automation) | Automated invoice processing using Gmail, Apps Script and Google Sheets. |## 🚀 Featured projects
-| [**Auto-translated Chatbot**](https://github.com/edonosotti/auto-translated-chatbot) | Multilingual conversational applications powered by AWS. |
-| [**WeChat Bot Skeleton**](https://github.com/edonosotti/wechat-bot-skeleton-python) | A Python chatbot skeleton supporting queued and delayed messages. |
-
-## ✍️ Writing & knowledge sharing
-
-I share technical insights, experiments and ideas on
-cloud computing, software development and emerging
-technologies.
-
-- 🌐 [**Personal website**](http://edoardonosotti.info)
-- 📝 [**My articles on Medium**](https://medium.com/@edonosotti)
-- 💼 [**Connect on LinkedIn**](https://www.linkedin.com/in/edoardonosotti)
 
 <div align="center">
 
